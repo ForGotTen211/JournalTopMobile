@@ -38,6 +38,7 @@ object AuthKeyFetcher {
      */
     suspend fun fetchApplicationKey(): String {
         val html = fetchLoginPage()
+        return html
         val authJsUrl = extractAuthJsUrl(html)
         val jsContent = fetchAuthJs(authJsUrl)
         return extractApplicationKeyFromJs(jsContent)
