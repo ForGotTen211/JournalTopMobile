@@ -51,6 +51,7 @@ kotlin {
             implementation(libs.ktor.client.cio)
             implementation(compose.runtime)
             implementation(compose.foundation)
+            implementation(libs.kotlinx.datetime)
             implementation(compose.material3)
             implementation(compose.ui)
             implementation(compose.components.resources)
